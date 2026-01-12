@@ -6,7 +6,7 @@ function App() {
   const [problem, setProblem] = useState('');
   const [solution, setSolution] = useState(null);
   const [loading, setLoading] = useState(false);
-  const [backendUrl, setBackendUrl] = useState('https://ai-student-backend.onrender.com');
+  const [backendUrl, setBackendUrl] = useState('https://ai-student-backend-21nf.onrender.com');
 
   const solveMath = async () => {
     if (!problem.trim()) {
@@ -149,5 +149,6 @@ function App() {
     </div>
   );
 }
+
 
 export default App;
